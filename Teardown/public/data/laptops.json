@@ -1,0 +1,223 @@
+{
+  "series": [
+    {
+      "id": "1",
+      "name": "Lenovo Legion",
+      "models": [
+        {
+          "id": "legion-5-2023",
+          "name": "Legion 5 (2023)",
+          "parts": [
+            {
+              "type": "CPU",
+              "name": "AMD Ryzen 7 7840HS",
+              "vendors": [
+                {"site":"Amazon","url":"https://www.amazon.com/ryzen-7-7840hs/s?k=ryzen+7+7840hs","price":"$349"},
+                {"site":"Alibaba","url":"https://www.alibaba.com/product-detail/Wholesale-Price-AMD-Ryzen-7-7840HS_1601155787065.html","price":"$335"}
+              ]
+            },
+            {
+              "type": "RAM",
+              "name": "16GB DDR5 4800MHz",
+              "vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=16GB+DDR5+4800MHz&crid=PSQSQ2GBEF5X&sprefix=16gb+ddr5+4800mhz%2Caps%2C339&ref=nb_sb_noss_1","price":"$79"}]
+            },
+            {
+              "type": "SSD",
+              "name": "1TB NVMe SSD",
+              "vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=1TB+NVMe+SSD&crid=YKCZ7HO1SHG8&sprefix=1tb+nvme+ssd%2Caps%2C260&ref=nb_sb_noss_1","price":"$99"}]
+            }
+          ]
+        },
+        {
+          "id": "legion-7-2024",
+          "name": "Legion 7 (2024)",
+          "parts": [
+            {"type":"CPU","name":"Intel Core i9-13980HX","vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=Intel+Core+i9-13980HX&crid=2CJGQRGG5P6KF&sprefix=intel+core+i9-13980hx%2Caps%2C242&ref=nb_sb_noss_1","price":"$679"}]},
+            {"type":"GPU","name":"NVIDIA RTX 4080 (mobile)","vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=NVIDIA+RTX+4080+%28mobile%29&crid=370QBQL90UGL0&sprefix=nvidia+rtx+4080+mobile+%2Caps%2C221&ref=nb_sb_noss_2","price":"$1199"}]}
+          ]
+        }
+      ],
+      "image": "lenovo_legion.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Acer TUF",
+      "models": [
+        {
+          "id": "tuf-gaming-2023",
+          "name": "TUF Gaming (2023)",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i7-12700H","vendors":[{"site":"Amazon","url":"https://www.amazon.com/i7-12700h/s?k=i7-12700h","price":"$399"}]},
+            {"type":"RAM","name":"8GB DDR4 3200MHz","vendors":[{"site":"Amazon","url":"https://amazon.example/ram8","price":"$34"}]}
+          ]
+        }
+      ],
+      "image": "acer_tuf.png"
+    },
+    {
+      "id": "3",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=Intel+Core+i9-12900H&crid=1BTAN141KENI2&sprefix=intel+core+i9-12900h%2Caps%2C269&ref=nb_sb_noss_1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://www.amazon.com/s?k=NVIDIA+RTX+3070+Ti+%28mobile%29&crid=17SQHJ900Q2DU&sprefix=nvidia+rtx+3070+ti+mobile+%2Caps%2C218&ref=nb_sb_noss_2","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-2",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-3",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-4",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-5",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-6",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-7",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-8",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "12",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-9",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    },
+    {
+      "id": "13",
+      "name": "Alienware",
+      "models":[
+        {
+          "id":"alienware-m15-copy-10",
+          "name":"Alienware M15",
+          "parts":[
+            {"type":"CPU","name":"Intel Core i9-12900H","vendors":[{"site":"Dell","url":"https://dell.example/cpu1","price":"$699"}]},
+            {"type":"GPU","name":"NVIDIA RTX 3070 Ti (mobile)","vendors":[{"site":"Amazon","url":"https://amazon.example/gpu3070","price":"$899"}]}
+          ]
+        }
+      ],
+      "image": "alienware.jpg"
+    }
+  ]
+}
